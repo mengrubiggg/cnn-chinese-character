@@ -5,7 +5,7 @@ from tensorflow.keras.layers import Conv2D, MaxPooling2D, Flatten, Dense
 from tensorflow.keras.preprocessing.image import ImageDataGenerator
 import matplotlib.pyplot as plt
 
-# ===== 基本參數（只需改這裡）=====
+# ===== 基本參數 =====
 IMG_SIZE = 64
 BATCH_SIZE = 32
 EPOCHS = 20
